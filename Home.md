@@ -24,7 +24,7 @@ The 5G App& Service Catalogue allow:
 * to add NFVI capabilities (e.g. placing of MEC platforms, HW accelerations, GPU availability and where, etc.)
 * to add description of additional VNF/VApp characteristics not related to LCM (e.g. App monitoring/configuration after instantiation)
 
-## Key features of the new catalogue (design objectives)
+## Key features (design objectives)
 * Unified and extendable format for descriptors
     * VNF packages [ETSI GS NFV IFA 011, ETSI GS SOL 004]
     * MEC apps [ETSI GS MEC 010-2]
