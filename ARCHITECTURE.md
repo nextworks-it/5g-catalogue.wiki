@@ -1,4 +1,4 @@
-The functional high-level design of the 5G App and Service Catalogue is depicted in Figure below
+[x](x)The functional high-level design of the 5G App and Service Catalogue is depicted in Figure below
 
 ![5G App and Service Catalogue functional high-level architecture](https://github.com/nextworks-it/5g-catalogue/blob/master/docs/5g-catalogue-hld.png)
 
@@ -19,8 +19,8 @@ The 5G App and Service Catalogue is developed as a Java Spring Boot application 
 * **Apache Maven**, tool for software project management that is based on the concept of project object model (POM).
 * **PostgresSQL**, SQL-based open source object-relational database system.
 * **Apache Kafka**, distributed streaming platform that allows to publish and subscribe to streams of records.
-* **NfvManoLibsSol001Common**, Java library developed in the context of the [http://www.5gmedia.eu/](5G-MEDIA project) and implementing the SOL 001 base datatypes.  
-* **NfvManoLibsSol001Descriptors**, Java library developed in the context of the [http://www.5gmedia.eu/](5G-MEDIA project) and implementing the SOL 001 NSD and VNFD information elements.  
+* **NfvManoLibsSol001Common**, Java library developed in the context of the [http://www.5gmedia.eu/](5G-MEDIA) project and implementing the SOL 001 base datatypes.  
+* **NfvManoLibsSol001Descriptors**, Java library developed in the context of the [http://www.5gmedia.eu/](5G-MEDIA) project and implementing the SOL 001 NSD and VNFD information elements.  
 * **J-OSMClient**, open source Java library implementing a client for operating on top of the OSM Service Orchestrator (SO) NBI.
 * **OpenStack4j**, open source Java library implementing a client which allows provisioning and control of an OpenStack instance.
 
