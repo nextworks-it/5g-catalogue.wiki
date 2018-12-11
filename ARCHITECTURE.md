@@ -1,7 +1,7 @@
 # 5G App & SERVICE CATALOGUE ARCHITECTURE
 The functional high-level design of the 5G App and Service Catalogue is depicted in Figure below
 
-![5G App and Service Catalogue functional high-level architecture](https://github.com/nextworks-it/5g-catalogue/wiki)
+![5G App and Service Catalogue functional high-level architecture](https://github.com/nextworks-it/5g-catalogue/blob/master/docs/5g-catalogue-hld.png)
 
 
 The main Catalogue’s building blocks are:
@@ -13,3 +13,19 @@ The main Catalogue’s building blocks are:
 * **MANO Plugins**: A MANO Plugin can be considered as a connector to a specific underlying MANO framework. In particular, a MANO Plugin is responsible for the translation of descriptors in the MANO-specific format, for the uploading of the package’s images and for actuating the NSD and VNF Package CRUD operation on top of the MANO SO.
 * **SDN Plugins**: An SDN Plugin is a component capable of deploying SDN Applications in a specific SDN Controller type.
  
+# Software requirements
+The 5G App and Service Catalogue is developed as a Java Spring Boot application  and adopts Maven  as build automation tool, PostgreSQL  as SQL database (DB) and Apache Kafka  as message broker. 
+
+* **Oracle-Java8**, Java Development Kit version 8 is preferred.
+* **Apache Maven**, tool for software project management that is based on the concept of project object model (POM).
+* **PostgresSQL**, SQL-based open source object-relational database system.
+* **Apache Kafka**, distributed streaming platform that allows to publish and subscribe to streams of records.
+* **NfvManoLibsSol001Common**, Java library developed in the context of the [http://www.5gmedia.eu/](5G-MEDIA project) and implementing the SOL 001 base datatypes.  
+* **NfvManoLibsSol001Descriptors**, Java library developed in the context of the [http://www.5gmedia.eu/](5G-MEDIA project) and implementing the SOL 001 NSD and VNFD information elements.  
+* **J-OSMClient**, open source Java library implementing a client for operating on top of the OSM Service Orchestrator (SO) NBI.
+* **OpenStack4j**, open source Java library implementing a client which allows provisioning and control of an OpenStack instance.
+
+
+## Simplified software architecture
+![5g-catalogue simplified software architecture](https://github.com/nextworks-it/5g-catalogue/blob/master/docs/5g-catalogue-sw.png)
+
