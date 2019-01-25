@@ -1,4 +1,4 @@
-(x)The functional high-level design of the 5G App and Service Catalogue is depicted in Figure below
+The functional high-level design of the 5G App and Service Catalogue is depicted in Figure below
 
 ![5G App and Service Catalogue functional high-level architecture](https://github.com/nextworks-it/5g-catalogue/blob/master/docs/5g-catalogue-hld.png)
 
