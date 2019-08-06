@@ -3,13 +3,13 @@
 The **5G App and Service Catalogue** is a catalogue for SDN/NFV applications and service package descriptors which provides all the functionalities needed for the management of NSDs and App/VNF Packages (i.e. on-boarding, removal, queries, enabling and disabling of specific descriptors or packages). 
 
 The catalogue originates from the following problem areas
-* _Issue #1: High fragmentation in VNF packages and NSD formats/contents_
+* _Problem #1: High fragmentation in VNF packages and NSD formats/contents_
     * Multiple Formats (TOSCA vs. YANG/JSON,  JuJu charms vs. cloud-init + Day1/Day2 configuration) 
     * Different approaches to encode variables (e.g. for conf, mon, output, auto-scaling rules)
     * Need to support NFVI specific extensions (SR-IOV, DPDK, containers instead of VMs, etc.)
     * Need to support also non NFV apps: SDN-Apps,  MEC apps(AppD), etc.
     * Need to be able specify application-specific monitoring params (not for the VM but for the service/function running on it)
-* _Issue #2: NFV standards mostly refer to single domain scenarios_
+* _Problem #2: NFV standards mostly refer to single domain scenarios_
     * Typically NFV Service Providers own a complete NFVI and act as Infrastructure providers and NFV operators.
     * Difficult to compose services from different providers
     * Difficult tointroduce new virtual applications from the customers (i.e. the Vertical)
